@@ -59,7 +59,7 @@ std::string ConnectionTestResult::summary() const {
 
     out << "  MTProto score: " << tp_score << "/100\n";
     out << "  TCP score:     " << tcp_score << "/100\n";
-    out << "  Media score:     " << tcp_score << "/100\n";
+    out << "  Media score:   " << media_score << "/100\n";
 
     out << "  TestProxy:\n";
     out << "    p50=" << test_proxy_res.p50() << "ms"
